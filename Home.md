@@ -1,4 +1,4 @@
-## Sprint 19기 7팀 위키 페이지입니다.
+Sprint 19기 7팀 위키 페이지입니다.
 
 ### 팀원
 - [이아름](https://github.com/aahreum)
